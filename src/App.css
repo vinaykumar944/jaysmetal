@@ -1,0 +1,253 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: "Open Sans", sans-serif;
+}
+strong {
+  font-weight: 600 !important;
+}
+
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s ease;
+  z-index: 1040;
+}
+
+.sidebar-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.sidebar-mobile {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100%;
+  background: #212529;
+  color: white;
+  transition: left 0.3s ease;
+  z-index: 1050;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-mobile.open {
+  left: 0;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+.list-group-item {
+  background-color: #d8d8d8 !important;
+  border: none !important;
+  font-weight: 700 !important;
+}
+.list-group-item.active {
+  background-color: #d8202b !important;
+}
+.jays_thead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.jays_thead_inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  justify-content: space-between;
+  /* gap: 10px; */
+}
+
+.jays_thead_inner.start {
+  align-items: flex-start;
+}
+
+.jays_thead_inner.end {
+  align-items: flex-end;
+}
+.jays_table tr th div {
+  height: 95px !important;
+}
+.jays_table tr th {
+  background-color: #f3f6ff;
+}
+th h6,
+td h6 {
+  margin-bottom: 0;
+}
+
+.jays_search_input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 0px !important;
+}
+.jays_search_icon {
+  background-color: #000;
+  padding: 10px 12px;
+  color: #fff;
+}
+.jays_cat_btn {
+  display: flex;
+  gap: 8px;
+  padding: 8px 20px;
+  border: 1px solid #000;
+  background-color: #000;
+  color: #fff;
+  font-size: 15px;
+  border-radius: 5px;
+}
+
+.jays_undercontruction {
+  background: url("https://www.arch2o.com/wp-content/uploads/2022/10/Arch2O-10-of-the-most-eye-opening-iconic-buildings-of-modern-architecture.jpg");
+  background-size: cover;
+  height: 100vh;
+  background-position: center;
+  padding-top: 50px;
+  text-align: center;
+  position: relative;
+}
+.jays_under_head {
+  font-size: 80px;
+  font-weight: 600;
+  margin: 0 auto;
+  margin-bottom: 48px;
+  text-align: center;
+  color: #fff;
+  margin-top: 25px;
+  position: relative;
+  z-index: 100;
+}
+.overlay {
+  background: #01000ae3;
+  height: 100%;
+  left: 0;
+  opacity: 0.4;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 2;
+}
+.jays_under_img {
+  position: relative;
+  z-index: 100;
+  width: 300px;
+  margin: auto;
+}
+.Jays_cat_topdiv {
+  display: flex;
+  gap: 15px;
+  justify-content: end;
+  flex-wrap: wrap;
+}
+
+.jays_icons {
+  font-size: 22px;
+}
+@media (max-width: 789px) {
+  .jays_under_head {
+    font-size: 30px;
+  }
+  .jays_under_img {
+    width: 150px;
+  }
+  .jays_under_head {
+    height: 70vh;
+  }
+  .jays_cat_btn {
+    display: flex;
+    gap: 4px;
+    padding: 5px 18px;
+    font-size: 12px;
+  }
+
+  .jays_cat_btn {
+    margin-top: 10px;
+  }
+  .jays_architect {
+    padding: 20px 10px !important;
+  }
+  .jays_icons {
+    font-size: 16px;
+  }
+  .jays_thead {
+    gap: 25px;
+  }
+  .card-body {
+    padding: 15px 4px !important;
+  }
+}
+
+.header-row {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.back-icon {
+  background: #d8202b;
+  padding: 8px;
+  color: #fff;
+  border-radius: 4px;
+}
+
+.card-section {
+  border-radius: 0;
+}
+
+.card-header {
+  cursor: pointer;
+  background: #d8202b;
+  color: #fff;
+  border-radius: 0;
+  padding: 15px;
+  margin-bottom: 1px;
+}
+
+.card-header:hover {
+  background: #b01825;
+}
+
+.collapse-content {
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+@media (max-width: 540px) {
+  .Jays_cat_topdiv {
+    justify-content: start;
+  }
+}
+@media (min-width: 1000px) and (max-width: 1600px) {
+  .jays_architect {
+    padding: 20px 40px !important;
+    overflow: hidden;
+  }
+}
+.jays_user {
+  display: block;
+}
+@media (min-width: 768px) and (max-width: 998px) {
+  .jays_user {
+    display: none;
+  }
+}
